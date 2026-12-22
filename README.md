@@ -136,5 +136,5 @@ devanagari-ocr/
 
 ## Author
 
-Sanchi — B.Tech (AI/ML), Final Year
+Manasvi Bharti — B.Tech (AI/ML), Final Year
 Department of Information Technology, Indira Gandhi Delhi Technical University for Women
